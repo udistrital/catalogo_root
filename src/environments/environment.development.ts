@@ -10,13 +10,13 @@ export const environment: CatalogoEnvironment = {
   appMenu: 'CATALOGO_MF',
   TOKEN: {
     AUTORIZATION_URL: 'https://autenticacion.portaloas.udistrital.edu.co/oauth2/authorize',
-    CLIENTE_ID: '',
+    CLIENTE_ID: 'Ir0hX14mdWEsWl9CFZefYOn8Xpsa',
     RESPONSE_TYPE: 'id_token token',
-    SCOPE: '',
-    REDIRECT_URL: '',
+    SCOPE: 'openid email role documento',
+    REDIRECT_URL: 'https://pruebascatalogo.portaloas.udistrital.edu.co/',
     SIGN_OUT_URL: 'https://autenticacion.portaloas.udistrital.edu.co/oidc/logout',
-    SIGN_OUT_REDIRECT_URL: '',
-    AUTENTICACION_MID: '',
+    SIGN_OUT_REDIRECT_URL: 'https://pruebascatalogo.portaloas.udistrital.edu.co/',
+    AUTENTICACION_MID: 'https://autenticacion.portaloas.udistrital.edu.co/apioas/autenticacion_mid/v1/token/userRol',
   },
   parcels: {
     '@udistrital/catalogo-root-config': '/udistrital-catalogo-root-config.js',

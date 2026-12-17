@@ -6,6 +6,7 @@ type Group = { titulo: string; [key: string]: string | Card };
 
 const groups = ['Gaia', 'Urano', 'Nix', 'ATHENEA'] as const;
 const catalogs: Record<string, Record<string, Group>> = { es, en } as unknown as Record<string, Record<string, Group>>;
+type ShellText = Record<string, string>;
 
 function element<K extends keyof HTMLElementTagNameMap>(tag: K, className?: string, text?: string): HTMLElementTagNameMap[K] {
   const node = document.createElement(tag);
@@ -27,6 +28,8 @@ export function createCatalogoShell() {
   const logo = element('img');
   logo.src = 'https://pruebasassets.portaloas.udistrital.edu.co/logotipos_aplicativos_svg/ud.svg';
   logo.alt = 'Universidad Distrital';
+  logo.width = 148;
+  logo.height = 74;
   brand.append(logo);
   const title = element('h1', 'catalogo-title', 'Catálogo de Aplicativos');
   const actions = element('nav', 'catalogo-actions');
@@ -52,9 +55,13 @@ export function createCatalogoShell() {
   catalog.setAttribute('aria-label', 'Aplicativos institucionales');
   const footer = element('footer', 'catalogo-footer');
   const office = element('div', 'footer-office');
-  office.append(element('strong', '', 'Oficina Asesora de Tecnologías e Información'), element('small', '', 'Universidad Distrital Francisco José de Caldas'));
+  const officeName = element('strong', '', 'Oficina Asesora de Tecnologías e Información');
+  const universityName = element('small', '', 'Universidad Distrital Francisco José de Caldas');
+  office.append(officeName, universityName);
   const contacts = element('div', 'footer-contacts');
-  contacts.append(element('span', '', 'Lunes a viernes · 8 a. m. – 5 p. m.'), element('span', '', '323 93 00 · Ext. 1112'));
+  const hours = element('span', '', 'Lunes a viernes · 8 a. m. – 5 p. m.');
+  const phone = element('span', '', '323 93 00 · Ext. 1112');
+  contacts.append(hours, phone);
   const address = element('a', '', 'Cl. 13 #31-75, Bogotá');
   address.href = 'https://maps.app.goo.gl/TwY2dq4BKEwDun3a6';
   const mail = element('a', '', 'computo@udistrital.edu.co');
@@ -65,6 +72,22 @@ export function createCatalogoShell() {
   let locale = 'es';
   try { locale = localStorage.getItem('catalogo_locale') === 'en' ? 'en' : 'es'; } catch { /* El catálogo permanece público. */ }
   language.value = locale;
+  function renderShellText() {
+    const text = (catalogs[locale]['SHELL'] ?? {}) as ShellText;
+    title.textContent = text['TITLE'];
+    home.textContent = text['HOME'];
+    chat.textContent = text['CHAT'];
+    login.textContent = text[authenticated ? 'LOGOUT' : 'LOGIN'];
+    language.setAttribute('aria-label', text['LANGUAGE']);
+    actions.setAttribute('aria-label', text['NAV']);
+    brand.setAttribute('aria-label', text['BRAND']);
+    officeName.textContent = text['OFFICE'];
+    universityName.textContent = text['UNIVERSITY'];
+    hours.textContent = text['HOURS'];
+    phone.textContent = text['PHONE'];
+    address.textContent = text['ADDRESS'];
+    document.documentElement.lang = locale;
+  }
   function renderCards() {
     catalog.replaceChildren();
     for (const groupName of groups) {
@@ -97,15 +120,17 @@ export function createCatalogoShell() {
       catalog.append(section);
     }
   }
+  let authenticated = false;
+  renderShellText();
   renderCards();
   language.addEventListener('change', () => {
     locale = language.value === 'en' ? 'en' : 'es';
     try { localStorage.setItem('catalogo_locale', locale); } catch { /* El cambio de idioma sigue funcionando. */ }
     renderCards();
+    renderShellText();
     window.dispatchEvent(new CustomEvent('catalogo-language', { detail: locale }));
   });
 
-  let authenticated = false;
   let clientReady = false;
   let pendingLogin = false;
   function showRoute() {
@@ -144,7 +169,7 @@ export function createCatalogoShell() {
   });
   window.addEventListener('catalogo-chat-state', (event) => {
     authenticated = (event as CustomEvent<{ status: string }>).detail.status === 'authenticated';
-    login.textContent = authenticated ? 'Cerrar sesión' : 'Iniciar sesión';
+    renderShellText();
     if (authenticated) {
       // Let OIDC finish its callback navigation before the shell opens the chat route.
       window.setTimeout(() => { if (window.location.pathname !== '/chat') navigate('/chat'); }, 0);

@@ -1,0 +1,266 @@
+{
+  "HEADER": {
+    "TITLE": "CONFIGURATION",
+    "SELECT": "Change language",
+    "LOGIN": "Log in",
+    "LOGOUT": "Log out",
+    "THEME": "Theme",
+    "OAS": "Advisory Office of Systems OAS",
+    "login": "Log in",
+    "desarrolladoPor": "Developed by"
+  },
+  "FOOTER": {
+    "TITLE": "CONFIGURATION",
+    "SELECT": "Change language",
+    "LOGIN": "Log in",
+    "LOGOUT": "Log out",
+    "THEME": "Theme",
+    "OAS": "Advisory Office of Systems OAS",
+    "login": "Log in",
+    "desarrolladoPor": "Developed by"
+  },
+  "ATHENEA": {
+    "titulo": "ATHENEA - Knowledge Management",
+    "Knowage": {
+      "nombre": "Knowage",
+      "descripcion": "System for raw data analysis and report management.",
+      "enlace": "https://inteligenciainstitucional.portaloas.udistrital.edu.co/knowage",
+      "imagen": "assets/images/knowage.png"
+    }, 
+    "Metabase": {
+      "nombre": "Metabase",
+      "descripcion": "System for the management and visualization of statistical reports.",
+      "enlace": "https://inteligenciainstitucional.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/metaBase.png"
+    },
+    "baseConocimiento": {
+      "nombre": "Knowledge Base",
+      "descripcion": "System for managing information about university applications, users, and processes.",
+      "enlace": "https://conocimiento.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/baseConocimiento.png"
+    }
+  },
+  "Nix": {
+    "titulo": "NIX - Financial Management",
+    "Titan": {
+      "nombre": "Titan",
+      "descripcion": "System for building payrolls and managing contractual payment obligations.",
+      "enlace": "https://titan.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/titan.png"
+    },
+    "Sisgplan": {
+      "nombre": "Sisgplan",
+      "descripcion": "System to support financial processes and generate reports for control entities.",
+      "enlace": "https://planeacion.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/sisgplan.png"
+    },
+    "Si-Capital": {
+      "nombre": "Si-Capital",
+      "descripcion": "Information system for accounting and financial management.",
+      "enlace": "https://sicapital.intranetoas.udistrital.edu.co:7777/sicapital/",
+      "imagen": "assets/images/siCapital.png"
+    }
+  },
+  "Urano": {
+    "titulo": "URANO - Academic Management",
+    "Apea": {
+      "nombre": "APEA",
+      "descripcion": "N/A",
+      "enlace": "",
+      "imagen": "assets/images/apea.png"
+    },
+    "Jano": {
+      "nombre": "Jano",
+      "descripcion": "System for registering contractors' résumés.",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co/jano",
+      "imagen": "assets/images/jano.png"
+    },
+    "Kyron": {
+      "nombre": "Kyron",
+      "descripcion": "System for processing information and teacher-related tasks.",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co/kyron",
+      "imagen": "assets/images/kyron.png"
+    },
+    "Polux": {
+      "nombre": "Polux",
+      "descripcion": "System for monitoring and managing students' thesis projects.",
+      "enlace": "https://polux.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/polux.png"
+    },
+    "Sga": {
+      "nombre": "SGA",
+      "descripcion": "System for managing academic procedures for students.",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/sga.png"
+    },
+    "SgaPosgrado": {
+      "nombre": "SGA Graduate",
+      "descripcion": "System for managing academic procedures exclusively for graduate students.",
+      "enlace": "https://sgamicroclientes.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/sgaPosgrado.png"
+    },
+    "Siciud": {
+      "nombre": "Siciud",
+      "descripcion": "System for registering and monitoring institutional research projects.",
+      "enlace": "",
+      "imagen": "assets/images/siciud.png"
+    },
+    "concursoDocente": {
+      "nombre": "Faculty Contest",
+      "descripcion": "System for registering faculty résumés.",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co/concurso",
+      "imagen": "assets/images/concursoDocente.png"
+    }
+  },
+  "Gaia": {
+    "titulo": "GAIA - Administrative Management",
+    "Agora": {
+      "nombre": "Agora",
+      "descripcion": "System for supplier management that supports quotation and contracting processes.",
+      "enlace": "https://evaluacion.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/agora.png"
+    },
+    "Argo": {
+      "nombre": "Argo",
+      "descripcion": "Support system for managing pre-contractual, contractual, and procurement processes.",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co/argo",
+      "imagen": "assets/images/argo.png"
+    },
+    "ArkaI": {
+      "nombre": "Arka I",
+      "descripcion": "System for managing warehouse operations and asset inventories.",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co/arka",
+      "imagen": "assets/images/arka1.png"
+    },
+    "ArkaII": {
+      "nombre": "Arka II",
+      "descripcion": "System for managing warehouse operations and asset inventories.",
+      "enlace": "https://arka.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/arka2.png"
+    },
+    "ModuloCumplidos": {
+      "nombre": "Compliance Module",
+      "descripcion": "System for managing reports on contractors’ work activities.",
+      "enlace": "https://contratistas.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/moduloCumplidos.png"
+    },
+    "Oikos": {
+      "nombre": "Oikos",
+      "descripcion": "System for managing university departments and physical spaces.",
+      "enlace": "https://oikosmicroclientes.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/oikos.png"
+    },
+    "Perseo": {
+      "nombre": "Perseo",
+      "descripcion": "System for conducting digital electoral processes within the university.",
+      "enlace": "https://voto.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/perseoVotoElectronico.png"
+    },
+    "ModuloResoluciones": {
+      "nombre": "Resolutions Module",
+      "descripcion": "Management system for special-hiring faculty that supports HR processes.",
+      "enlace": "https://resoluciones.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/moduloResoluciones.png"
+    },
+    "Sisifo": {
+      "nombre": "Sisifo",
+      "descripcion": "System for managing improvement plans in academic-administrative processes.",
+      "enlace": "https://pruebassisifomicroclientes.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/sisifo.png"
+    },
+    "Temis": {
+      "nombre": "Temis",
+      "descripcion": "System for supporting pension quota calculations with external entities.",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co/gefad",
+      "imagen": "assets/images/temis.png"
+    },
+    "Iris": {
+      "nombre": "Iris",
+      "descripcion": "System for managing procedures generated within the university.",
+      "enlace": "https://iris.portaloas.udistrital.edu.co/scp/login.php",
+      "imagen": "assets/images/iris.png"
+    },
+    "AccesoUD": {
+      "nombre": "Acceso UD",
+      "descripcion": "Web application for using university ID cards.",
+      "enlace": "https://accesoud.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/metis.png"
+    }
+  },
+  "CHAT": {
+    "LAUNCHER": {
+      "OPEN": "Open the OATI Assistant",
+      "LABEL": "OATI Assistant"
+    },
+    "HEADER": {
+      "TITLE": "OATI Assistant",
+      "SUBTITLE": "Guidance on institutional systems and services"
+    },
+    "ACTION": {
+      "NEW": "New conversation",
+      "LOGOUT": "Sign out of institutional session",
+      "CLOSE": "Close assistant"
+    },
+    "AUTH": {
+      "TITLE": "Sign in with your institutional account",
+      "EXPIRED_TITLE": "Your institutional session has ended",
+      "DESCRIPTION": "Sign in before using the assistant so the service can protect access and associate each conversation with its user.",
+      "ASSURANCE": "Authentication takes place through the University's institutional service. The catalog remains available if you do not sign in.",
+      "LOGIN": "Institutional sign in",
+      "CONNECTING": "Connecting to authentication...",
+      "CATALOG_PUBLIC": "Sign-in is required only to use the OATI Assistant.",
+      "EXPIRED": "Your session expired. Sign in again to continue.",
+      "CALLBACK_ERROR": "We could not complete sign-in. You can try again without affecting the catalog.",
+      "LOGIN_ERROR": "We could not open institutional sign-in.",
+      "STORAGE_ERROR": "This browser cannot prepare secure authentication in this tab.",
+      "CONFIGURATION": "Assistant authentication is not enabled for this environment yet."
+    },
+    "WELCOME": {
+      "TITLE": "How can we guide you?",
+      "INTRO": "Ask about Universidad Distrital applications and institutional services. I can guide you using the information currently available.",
+      "PRECISION_LEAD": "For a more accurate answer,",
+      "PRECISION_HIGHLIGHT": "include the system name and explain what you need to know or do",
+      "PRECISION_DETAIL": "You can mention the feature, process, or difficulty you are experiencing.",
+      "PROBLEM_LEAD": "If you are reporting a problem, describe what you were trying to do and the error message,",
+      "PRIVACY_HIGHLIGHT": "without sharing passwords, identification numbers, or personal information"
+    },
+    "MESSAGE": {
+      "YOU": "You",
+      "ASSISTANT": "OATI Assistant"
+    },
+    "STATUS": {
+      "THINKING": "Consulting authorized information"
+    },
+    "SOURCES": {
+      "TITLE": "Sources consulted"
+    },
+    "COMPOSER": {
+      "LABEL": "Write your question",
+      "PLACEHOLDER": "Ask about a system or service...",
+      "SEND": "Send message",
+      "PRIVACY": "Answers depend on the available documentation. Do not share sensitive information."
+    },
+    "ERROR": {
+      "RETRY": "Try again",
+      "INVALID_RESPONSE": "The assistant returned a response we could not process.",
+      "SESSION": "We could not validate this conversation session.",
+      "SESSION_STORAGE": "This browser cannot create a secure chat session.",
+      "CONFIGURATION": "The assistant is not yet connected to the institutional API in this environment.",
+      "UNAUTHORIZED": "Your institutional session expired. Sign in again.",
+      "TOKEN_UNAVAILABLE": "The institutional token is unavailable or has expired. Close and reopen the assistant.",
+      "TOKEN_REJECTED": "The institutional service rejected the assistant token request. Contact the service administrator.",
+      "TOKEN_SERVICE": "The institutional token service is unavailable. Try again later.",
+      "TOKEN_CONNECTION": "Could not connect to the institutional token service. Check your connection and retry.",
+      "TOKEN_TIMEOUT": "The institutional token service timed out. Try again.",
+      "TOKEN_INVALID_RESPONSE": "The institutional token service returned an unexpected response.",
+      "TOKEN_CONFIGURATION": "Institutional token acquisition is not configured for this assistant.",
+      "FORBIDDEN": "Your account does not have permission to use this assistant.",
+      "INTEGRATION": "We could not connect the assistant to the institutional API. Please try again later.",
+      "TIMEOUT": "The response is taking longer than expected. Please try again.",
+      "RATE_LIMIT": "You have made several requests. Please wait a moment to continue.",
+      "INVALID_REQUEST": "We could not send this message. Please review its content.",
+      "CONNECTION": "The assistant is offline. The catalog is still available.",
+      "UNAVAILABLE": "The assistant is temporarily unavailable. Please try again in a few minutes."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@udistrital/catalogo-root-config",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "webpack serve --mode development --env local",
+    "build": "webpack --mode production --env local",
+    "build:test": "webpack --mode production --env test",
+    "build:prod": "webpack --mode production --env prod",
+    "test": "node --test tests/*.test.cjs",
+    "test:e2e": "node tests/browser.cjs && node tests/callback.cjs"
+  },
+  "dependencies": {
+    "single-spa": "6.0.3",
+    "single-spa-layout": "3.0.0",
+    "systemjs": "6.15.1",
+    "zone.js": "0.15.1"
+  },
+  "devDependencies": {
+    "copy-webpack-plugin": "12.0.2",
+    "html-webpack-plugin": "5.6.5",
+    "playwright-core": "^1.66.0",
+    "ts-loader": "9.5.2",
+    "typescript": "5.7.3",
+    "webpack": "5.98.0",
+    "webpack-cli": "6.0.1",
+    "webpack-dev-server": "5.2.1"
+  }
+}

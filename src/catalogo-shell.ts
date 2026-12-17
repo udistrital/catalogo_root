@@ -1,0 +1,168 @@
+import es from './assets/i18n/es.json';
+import en from './assets/i18n/en.json';
+
+type Card = { nombre: string; descripcion: string; enlace: string; imagen: string };
+type Group = { titulo: string; [key: string]: string | Card };
+
+const groups = ['Gaia', 'Urano', 'Nix', 'ATHENEA'] as const;
+const catalogs: Record<string, Record<string, Group>> = { es, en } as unknown as Record<string, Record<string, Group>>;
+
+function element<K extends keyof HTMLElementTagNameMap>(tag: K, className?: string, text?: string): HTMLElementTagNameMap[K] {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text) node.textContent = text;
+  return node;
+}
+
+function routeIsChat(): boolean {
+  return window.location.pathname === '/chat'
+    || /(?:^|&)(?:access_token|id_token|error)=/.test(window.location.hash.slice(1));
+}
+
+export function createCatalogoShell() {
+  const header = element('header', 'catalogo-header');
+  const brand = element('a', 'catalogo-brand');
+  brand.href = '/';
+  brand.setAttribute('aria-label', 'Ir al catálogo');
+  const logo = element('img');
+  logo.src = 'https://pruebasassets.portaloas.udistrital.edu.co/logotipos_aplicativos_svg/ud.svg';
+  logo.alt = 'Universidad Distrital';
+  brand.append(logo);
+  const title = element('h1', 'catalogo-title', 'Catálogo de Aplicativos');
+  const actions = element('nav', 'catalogo-actions');
+  actions.setAttribute('aria-label', 'Navegación del catálogo');
+  const home = element('a', '', 'Aplicativos');
+  home.href = '/';
+  const chat = element('a', '', 'Asistente');
+  chat.href = '/chat';
+  const language = element('select', 'catalogo-language') as HTMLSelectElement;
+  language.setAttribute('aria-label', 'Idioma');
+  for (const code of ['es', 'en']) {
+    const option = element('option', '', code.toUpperCase());
+    option.value = code;
+    language.append(option);
+  }
+  const login = element('button', 'catalogo-login', 'Iniciar sesión');
+  login.type = 'button';
+  actions.append(home, chat, language, login);
+  header.append(brand, title, actions);
+
+  const catalog = element('section', 'catalogo-container');
+  catalog.id = 'catalogo-home';
+  catalog.setAttribute('aria-label', 'Aplicativos institucionales');
+  const footer = element('footer', 'catalogo-footer');
+  const office = element('div', 'footer-office');
+  office.append(element('strong', '', 'Oficina Asesora de Tecnologías e Información'), element('small', '', 'Universidad Distrital Francisco José de Caldas'));
+  const contacts = element('div', 'footer-contacts');
+  contacts.append(element('span', '', 'Lunes a viernes · 8 a. m. – 5 p. m.'), element('span', '', '323 93 00 · Ext. 1112'));
+  const address = element('a', '', 'Cl. 13 #31-75, Bogotá');
+  address.href = 'https://maps.app.goo.gl/TwY2dq4BKEwDun3a6';
+  const mail = element('a', '', 'computo@udistrital.edu.co');
+  mail.href = 'mailto:computo@udistrital.edu.co';
+  contacts.append(address, mail);
+  footer.append(office, contacts);
+
+  let locale = 'es';
+  try { locale = localStorage.getItem('catalogo_locale') === 'en' ? 'en' : 'es'; } catch { /* El catálogo permanece público. */ }
+  language.value = locale;
+  function renderCards() {
+    catalog.replaceChildren();
+    for (const groupName of groups) {
+      const data = catalogs[locale][groupName];
+      const section = element('section', 'catalogo-programas');
+      section.append(element('h2', '', data.titulo));
+      const grid = element('div', 'app-grid');
+      for (const [key, item] of Object.entries(data)) {
+        if (key === 'titulo' || key === 'Apea' || typeof item === 'string') continue;
+        const card = item as Card;
+        const link = element('a', 'app-card');
+        if (card.enlace && /^https:\/\//.test(card.enlace)) {
+          link.href = card.enlace;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+        } else {
+          link.removeAttribute('href');
+        }
+        const front = element('span', 'card-front');
+        const image = element('img', 'app-image');
+        image.src = `/${card.imagen.replace(/^\/+/, '')}`;
+        image.alt = card.nombre;
+        front.append(image);
+        const back = element('span', 'card-back');
+        back.append(element('strong', '', card.nombre), element('span', '', card.descripcion));
+        link.append(front, back);
+        grid.append(link);
+      }
+      section.append(grid);
+      catalog.append(section);
+    }
+  }
+  renderCards();
+  language.addEventListener('change', () => {
+    locale = language.value === 'en' ? 'en' : 'es';
+    try { localStorage.setItem('catalogo_locale', locale); } catch { /* El cambio de idioma sigue funcionando. */ }
+    renderCards();
+    window.dispatchEvent(new CustomEvent('catalogo-language', { detail: locale }));
+  });
+
+  let authenticated = false;
+  let clientReady = false;
+  let pendingLogin = false;
+  function showRoute() {
+    const chatRoute = routeIsChat();
+    catalog.hidden = chatRoute;
+    const main = document.getElementById('catalogo-root-main');
+    if (main) main.hidden = !chatRoute;
+    home.setAttribute('aria-current', chatRoute ? 'false' : 'page');
+    chat.setAttribute('aria-current', chatRoute ? 'page' : 'false');
+  }
+  function navigate(path: string) {
+    history.pushState(null, '', path);
+    showRoute();
+  }
+  for (const [link, path] of [[home, '/'], [chat, '/chat']] as const) {
+    link.addEventListener('click', (event) => { event.preventDefault(); navigate(path); });
+  }
+  brand.addEventListener('click', (event) => { event.preventDefault(); navigate('/'); });
+  window.addEventListener('popstate', showRoute);
+  window.addEventListener('catalogo-chat-home', () => navigate('/'));
+  login.addEventListener('click', () => {
+    if (authenticated) {
+      window.dispatchEvent(new Event('catalogo-chat-logout'));
+      return;
+    }
+    navigate('/chat');
+    if (clientReady) window.dispatchEvent(new Event('catalogo-chat-login'));
+    else pendingLogin = true;
+  });
+  window.addEventListener('catalogo-chat-ready', () => {
+    clientReady = true;
+    if (pendingLogin) {
+      pendingLogin = false;
+      window.dispatchEvent(new Event('catalogo-chat-login'));
+    }
+  });
+  window.addEventListener('catalogo-chat-state', (event) => {
+    authenticated = (event as CustomEvent<{ status: string }>).detail.status === 'authenticated';
+    login.textContent = authenticated ? 'Cerrar sesión' : 'Iniciar sesión';
+    if (authenticated) {
+      // Let OIDC finish its callback navigation before the shell opens the chat route.
+      window.setTimeout(() => { if (window.location.pathname !== '/chat') navigate('/chat'); }, 0);
+    }
+  });
+
+  document.body.prepend(header, catalog);
+  function orderShell() {
+    // single-spa-layout may insert its main before the shell during activation.
+    // Keep the institutional header above both routes and the footer below them.
+    const main = document.getElementById('catalogo-root-main');
+    if (document.body.firstElementChild !== header) document.body.prepend(header);
+    if (main && catalog.nextElementSibling !== main) document.body.insertBefore(catalog, main);
+    if (footer.parentElement !== document.body || footer !== document.body.lastElementChild) document.body.append(footer);
+    showRoute();
+  }
+  return () => {
+    orderShell();
+    new MutationObserver(orderShell).observe(document.body, { childList: true });
+  };
+}

@@ -1,0 +1,266 @@
+{
+  "HEADER": {
+    "TITLE": "CONFIGURACION",
+    "SELECT": "Cambiar idioma",
+    "LOGIN": "Iniciar sesión",
+    "LOGOUT": "Cerrar sesión",
+    "THEME": "Tema",
+    "OAS": "Oficina Asesora de Sistemas OAS",
+    "login": "Iniciar Sesión",
+    "desarrolladoPor": "Desarrollado por"
+  },
+  "FOOTER": {
+    "TITLE": "CONFIGURACION",
+    "SELECT": "Cambiar idioma",
+    "LOGIN": "Iniciar sesión",
+    "LOGOUT": "Cerrar sesión",
+    "THEME": "Tema",
+    "OAS": "Oficina Asesora de Sistemas OAS",
+    "login": "Iniciar Sesión",
+    "desarrolladoPor": "Desarrollado por"
+  },
+  "ATHENEA": {
+    "titulo": "ATHENEA - Gestión del conocimiento",
+    "Knowage": {
+      "nombre": "Knowage",
+      "descripcion": "Sistema para la gestión de reportes.",
+      "enlace": "https://inteligenciainstitucional.portaloas.udistrital.edu.co/knowage",
+      "imagen": "assets/images/knowage.png"
+    }, 
+    "Metabase": {
+      "nombre": "Metabase",
+      "descripcion": "Sistemas para la gestión y visualización de reportes estadísticos.",
+      "enlace": "https://inteligenciainstitucional.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/metaBase.png"
+    },
+    "baseConocimiento": {
+      "nombre": "Base de conocimiento",
+      "descripcion": "Sistema para la gestión de información sobre los aplicativos, usuarios y procesos de la universidad.",
+      "enlace": "https://conocimiento.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/baseConocimiento.png"
+    }
+  },
+  "Nix": {
+    "titulo": "NIX - Gestión financiera",
+    "Titan": {
+      "nombre": "Titán",
+      "descripcion": "Sistema de liquidicación institucional.",
+      "enlace": "https://titan.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/titan.png"
+    },
+    "Sisgplan": {
+      "nombre": "Sisgplan",
+      "descripcion": "Sistema de planeación y seguimiento a la gestión de planes de acción.",
+      "enlace": "https://planeacion.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/sisgplan.png"
+    },
+    "Si-Capital": {
+      "nombre": "Si-Capital",
+      "descripcion": "Sistema de informacion para la gestion contable y financiera.",
+      "enlace": "https://sicapital.intranetoas.udistrital.edu.co:7777/sicapital/",
+      "imagen": "assets/images/siCapital.png"
+    }
+  },
+  "Urano": {
+    "titulo": "URANO - Gestión académica",
+    "Apea": {
+      "nombre": "APEA",
+      "descripcion": "NA",
+      "enlace": "",
+      "imagen": "assets/images/apea.png"
+    },
+    "Jano": {
+      "nombre": "Jano",
+      "descripcion": "Sistema para registro de hojas de vida de contratistas.",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co/jano",
+      "imagen": "assets/images/jano.png"
+    },
+    "Kyron": {
+      "nombre": "Kyron",
+      "descripcion": "Sistema para el trámite de información y gestiones de docentes.",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co/kyron",
+      "imagen": "assets/images/kyron.png"
+    },
+    "Polux": {
+      "nombre": "Pólux",
+      "descripcion": "Sistema para el seguimiento y gestión de trabajos de grado de los estudiantes.",
+      "enlace": "https://polux.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/polux.png"
+    },
+    "Sga": {
+      "nombre": "SGA",
+      "descripcion": "Sistema para la gestión de trámites académicos para estudiantes.",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/sga.png"
+    },
+    "SgaPosgrado": {
+      "nombre": "SGA Posgrado",
+      "descripcion": "Sistema para la gestión de trámites académicos para estudiantes solo de posgrado.",
+      "enlace": "https://sgamicroclientes.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/sgaPosgrado.png"
+    },
+    "Siciud": {
+      "nombre": "Siciud",
+      "descripcion": "Sistema para el registro y seguimiento de proyectos de investigación institucional.",
+      "enlace": "",
+      "imagen": "assets/images/siciud.png"
+    },
+    "concursoDocente": {
+      "nombre": "Concurso docente",
+      "descripcion": "Sistema para la gestion del concurso docente.",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co/concurso",
+      "imagen": "assets/images/concursoDocente.png"
+    }
+  },
+  "Gaia": {
+    "titulo": "GAIA - Gestión administrativa",
+    "Agora": {
+      "nombre": "Agora",
+      "descripcion": "Sistema para la gestión de proveedores que apoya procesos de cotización y contratación.",
+      "enlace": "https://evaluacion.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/agora.png"
+    },
+    "Argo": {
+      "nombre": "Argo",
+      "descripcion": "Sistema de apoyo para la gestión de procesos precontractuales, contractuales y de compras",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co/argo",
+      "imagen": "assets/images/argo.png"
+    },
+    "ArkaI": {
+      "nombre": "Arka I",
+      "descripcion": "Sistema para la gestión de los movimientos de almacén e inventarios de bienes",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co/arka",
+      "imagen": "assets/images/arka1.png"
+    },
+    "ArkaII": {
+      "nombre": "Arka II",
+      "descripcion": "Sistema para la gestión de los movimientos de almacén e inventarios de bienes",
+      "enlace": "https://arka.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/arka2.png"
+    },
+    "ModuloCumplidos": {
+      "nombre": "Módulo de cumplidos",
+      "descripcion": "Sistema para la gestión de informes sobre las actividades laborales de los contratistas.",
+      "enlace": "https://contratistas.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/moduloCumplidos.png"
+    },
+    "Oikos": {
+      "nombre": "Oikos",
+      "descripcion": "Sistema para la gestión de dependencias y espacios físicos de la universidad.",
+      "enlace": "https://oikosmicroclientes.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/oikos.png"
+    },
+    "Perseo": {
+      "nombre": "Perseo",
+      "descripcion": "Sistema para el desarrollo de procesos electorales dentro de la universidad de forma digital.",
+      "enlace": "https://voto.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/perseoVotoElectronico.png"
+    },
+    "ModuloResoluciones": {
+      "nombre": "Módulo de resoluciones",
+      "descripcion": "Sistema de gestión de los docentes de vinculación especial que apoya procesos de RRHH.",
+      "enlace": "https://resoluciones.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/moduloResoluciones.png"
+    },
+    "Sisifo": {
+      "nombre": "Sísifo",
+      "descripcion": "Sistema para la gestión de planes de mejoramiento en los procesos académico administrativos",
+      "enlace": "https://pruebassisifomicroclientes.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/sisifo.png"
+    },
+    "Temis": {
+      "nombre": "Temis",
+      "descripcion": "Sistema de apoyo en el cálculo de las cuotas partes pensionales con entidades externas.",
+      "enlace": "https://funcionarios.portaloas.udistrital.edu.co/gefad",
+      "imagen": "assets/images/temis.png"
+    },
+    "Iris": {
+      "nombre": "Iris",
+      "descripcion": "Sistema para la gestión de trámites generados al interior de la universidad.",
+      "enlace": "https://iris.portaloas.udistrital.edu.co/scp/login.php",
+      "imagen": "assets/images/iris.png"
+    },
+    "AccesoUD": {
+      "nombre": "Acceso UD",
+      "descripcion": "Aplicación web para el uso de carnets de la universidad.",
+      "enlace": "https://accesoud.portaloas.udistrital.edu.co",
+      "imagen": "assets/images/metis.png"
+    }
+  },
+  "CHAT": {
+    "LAUNCHER": {
+      "OPEN": "Abrir asistente OATI",
+      "LABEL": "Asistente OATI"
+    },
+    "HEADER": {
+      "TITLE": "Asistente OATI",
+      "SUBTITLE": "Orientación sobre sistemas y servicios institucionales"
+    },
+    "ACTION": {
+      "NEW": "Nueva conversación",
+      "LOGOUT": "Cerrar sesión institucional",
+      "CLOSE": "Cerrar asistente"
+    },
+    "AUTH": {
+      "TITLE": "Accede con tu cuenta institucional",
+      "EXPIRED_TITLE": "Tu sesión institucional finalizó",
+      "DESCRIPTION": "Para proteger el servicio y asociar cada conversación a su usuario, inicia sesión antes de consultar el asistente.",
+      "ASSURANCE": "La autenticación se realiza en el servicio institucional de la Universidad. El catálogo seguirá disponible aunque no inicies sesión.",
+      "LOGIN": "Iniciar sesión institucional",
+      "CONNECTING": "Conectando con autenticación...",
+      "CATALOG_PUBLIC": "El inicio de sesión se solicita únicamente para usar el Asistente OATI.",
+      "EXPIRED": "Tu sesión expiró. Inicia sesión nuevamente para continuar.",
+      "CALLBACK_ERROR": "No fue posible completar el inicio de sesión. Puedes intentarlo nuevamente sin afectar el catálogo.",
+      "LOGIN_ERROR": "No fue posible abrir el inicio de sesión institucional.",
+      "STORAGE_ERROR": "El navegador no permite preparar una autenticación segura en esta pestaña.",
+      "CONFIGURATION": "La autenticación del asistente aún no está habilitada para este entorno."
+    },
+    "WELCOME": {
+      "TITLE": "¿En qué podemos orientarte?",
+      "INTRO": "Consulta información sobre los aplicativos y servicios institucionales de la Universidad Distrital. Puedo orientarte con base en la información disponible.",
+      "PRECISION_LEAD": "Para obtener una respuesta más precisa,",
+      "PRECISION_HIGHLIGHT": "escribe el nombre del sistema y explica qué necesitas saber o realizar",
+      "PRECISION_DETAIL": "Puedes indicar la funcionalidad, el trámite o la dificultad que estás presentando.",
+      "PROBLEM_LEAD": "Si reportas un problema, describe qué estabas intentando hacer y el mensaje de error,",
+      "PRIVACY_HIGHLIGHT": "sin compartir contraseñas, números de documento ni datos personales"
+    },
+    "MESSAGE": {
+      "YOU": "Tú",
+      "ASSISTANT": "Asistente OATI"
+    },
+    "STATUS": {
+      "THINKING": "Consultando información autorizada"
+    },
+    "SOURCES": {
+      "TITLE": "Fuentes consultadas"
+    },
+    "COMPOSER": {
+      "LABEL": "Escribe tu pregunta",
+      "PLACEHOLDER": "Escribe tu consulta sobre un sistema o servicio...",
+      "SEND": "Enviar mensaje",
+      "PRIVACY": "Las respuestas dependen de la documentación disponible. No compartas información sensible."
+    },
+    "ERROR": {
+      "RETRY": "Reintentar",
+      "INVALID_RESPONSE": "El asistente devolvió una respuesta que no pudimos procesar.",
+      "SESSION": "No fue posible validar la sesión de la conversación.",
+      "SESSION_STORAGE": "Este navegador no permite crear una sesión segura para el chat.",
+      "CONFIGURATION": "El asistente aún no está conectado al API institucional de este entorno.",
+      "UNAUTHORIZED": "Tu sesión institucional expiró. Inicia sesión nuevamente.",
+      "TOKEN_UNAVAILABLE": "El token institucional no está disponible o expiró. Vuelve a abrir el asistente.",
+      "TOKEN_REJECTED": "El servicio institucional rechazó la emisión del token del asistente. Contacta al administrador del servicio.",
+      "TOKEN_SERVICE": "El servicio institucional de token no está disponible. Inténtalo más tarde.",
+      "TOKEN_CONNECTION": "No fue posible conectar con el servicio institucional de token. Verifica la conexión e inténtalo nuevamente.",
+      "TOKEN_TIMEOUT": "El servicio institucional de token tardó demasiado. Inténtalo nuevamente.",
+      "TOKEN_INVALID_RESPONSE": "El servicio institucional de token devolvió una respuesta inesperada.",
+      "TOKEN_CONFIGURATION": "No está configurada la obtención del token institucional para el asistente.",
+      "FORBIDDEN": "Tu cuenta no tiene permiso para usar este asistente.",
+      "INTEGRATION": "No fue posible conectar el asistente con el API institucional. Inténtalo nuevamente más tarde.",
+      "TIMEOUT": "La respuesta está tardando más de lo esperado. Inténtalo nuevamente.",
+      "RATE_LIMIT": "Has realizado varias consultas. Espera un momento para continuar.",
+      "INVALID_REQUEST": "No fue posible enviar el mensaje. Revisa su contenido.",
+      "CONNECTION": "No hay conexión con el asistente. El catálogo sigue disponible.",
+      "UNAVAILABLE": "El asistente no está disponible temporalmente. Inténtalo de nuevo en unos minutos."
+    }
+  }
+}

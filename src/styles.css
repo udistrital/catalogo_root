@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+html { min-height: 100%; }
+body { margin: 0; min-height: 100dvh; display: flex; flex-direction: column; font-family: 'Raleway', 'Open Sans', system-ui, sans-serif; color: #183149; background: #f4f7fb; }
+[hidden] { display: none !important; }
+button, select { font: inherit; }
+a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid #0f8f83; outline-offset: 3px; }
+.catalogo-header { position: relative; z-index: 3; min-height: 80px; display: grid; grid-template-columns: minmax(80px, 1fr) auto minmax(350px, 1fr); align-items: center; gap: 20px; padding: 10px clamp(16px, 3vw, 48px); background: white; border-bottom: 1px solid #dce6ed; }
+.catalogo-brand { display: flex; align-items: center; width: max-content; text-decoration: none; color: #073866; }
+.catalogo-brand img { height: 54px; max-width: 105px; object-fit: contain; }
+.catalogo-title { margin: 0; color: #003366; font-size: clamp(1.1rem, 2vw, 1.45rem); font-weight: 700; text-align: center; }
+.catalogo-actions { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 8px; }
+.catalogo-actions a { text-decoration: none; color: #0b315b; padding: 9px 12px; border-radius: 9px; }
+.catalogo-actions a[aria-current="page"] { background: #e8f1f7; font-weight: 700; }
+.catalogo-language { padding: 9px; border: 1px solid #c3d0df; border-radius: 9px; background: white; color: #0b315b; }
+.catalogo-login { padding: 11px 17px; border: 0; border-radius: 8px; background: #003b70; color: white; font-weight: 650; cursor: pointer; }
+.catalogo-login:hover { background: #155c98; }
+#catalogo-home { flex: 1; width: min(1440px, 100%); margin: 0 auto; padding: clamp(20px, 4vw, 48px); }
+.catalogo-programas { background: white; padding: clamp(20px, 3vw, 32px); margin-bottom: 28px; border-radius: 16px; box-shadow: 0 5px 20px #14314a10; }
+.catalogo-programas h2 { color: #003366; font-size: 1.35rem; margin: 0 0 24px; }
+.app-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); gap: 20px; }
+.app-card { height: 180px; position: relative; display: block; color: inherit; text-decoration: none; perspective: 1000px; border-radius: 13px; }
+.card-front, .card-back { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 14px; border-radius: 13px; background: white; box-shadow: 0 5px 20px #14314a18; backface-visibility: hidden; transition: transform .45s ease; overflow: hidden; }
+.card-front img { width: 100%; height: 132px; object-fit: contain; }
+.card-back { text-align: center; gap: 8px; transform: rotateY(180deg); }
+.card-back span { font-size: .8rem; line-height: 1.35; overflow: hidden; }
+.app-card:hover .card-front, .app-card:focus-visible .card-front { transform: rotateY(180deg); }
+.app-card:hover .card-back, .app-card:focus-visible .card-back { transform: rotateY(0); }
+#catalogo-root-main { flex: 1; min-height: 0; display: flex; width: 100%; }
+#catalogo-root-main > div, #catalogo-root-main single-spa-application, #catalogo-root-main app-root { flex: 1; min-width: 0; display: block; }
+.catalogo-footer { min-height: 74px; padding: 12px clamp(16px, 4vw, 56px); background: white; border-top: 1px solid #dce6ed; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 28px; font-size: .8rem; }
+.footer-office { display: flex; flex-direction: column; gap: 3px; color: #173c5d; }
+.footer-office small { color: #627789; }
+.footer-contacts { display: flex; flex-wrap: wrap; gap: 8px 18px; color: #4c6378; }
+.catalogo-footer a { color: #074986; }
+#catalogo-config-error:not([hidden]) { padding: 1rem; border-left: 4px solid #b04b00; background: #fff4e3; }
+@media (max-width: 900px) { .catalogo-header { grid-template-columns: auto 1fr; } .catalogo-title { justify-self: start; } .catalogo-actions { grid-column: 1 / -1; justify-content: flex-end; } }
+@media (max-width: 600px) { .catalogo-header { gap: 6px 12px; } .catalogo-brand img { height: 42px; } .catalogo-actions { justify-content: space-between; gap: 4px; } .catalogo-actions a { padding: 7px; } .catalogo-login { padding: 9px; } .app-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .app-card { height: 148px; } .catalogo-footer { justify-content: center; text-align: center; } .footer-contacts { justify-content: center; } }

@@ -1,4 +1,19 @@
 {
+  "SHELL": {
+    "TITLE": "Catálogo de Aplicativos",
+    "HOME": "Aplicativos",
+    "CHAT": "Asistente",
+    "LOGIN": "Iniciar sesión",
+    "LOGOUT": "Cerrar sesión",
+    "LANGUAGE": "Idioma",
+    "NAV": "Navegación del catálogo",
+    "BRAND": "Ir al catálogo",
+    "OFFICE": "Oficina Asesora de Tecnologías e Información",
+    "UNIVERSITY": "Universidad Distrital Francisco José de Caldas",
+    "HOURS": "Lunes a viernes · 8 a. m. – 5 p. m.",
+    "PHONE": "323 93 00 · Ext. 1112",
+    "ADDRESS": "Cl. 13 #31-75, Bogotá"
+  },
   "HEADER": {
     "TITLE": "CONFIGURACION",
     "SELECT": "Cambiar idioma",

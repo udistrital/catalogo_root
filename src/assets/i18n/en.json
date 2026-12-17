@@ -1,4 +1,19 @@
 {
+  "SHELL": {
+    "TITLE": "Application Catalog",
+    "HOME": "Applications",
+    "CHAT": "Assistant",
+    "LOGIN": "Sign in",
+    "LOGOUT": "Sign out",
+    "LANGUAGE": "Language",
+    "NAV": "Catalog navigation",
+    "BRAND": "Go to catalog",
+    "OFFICE": "Advisory Office of Technology and Information",
+    "UNIVERSITY": "Francisco José de Caldas District University",
+    "HOURS": "Monday to Friday · 8 a.m. – 5 p.m.",
+    "PHONE": "323 93 00 · Ext. 1112",
+    "ADDRESS": "13th St. #31-75, Bogotá"
+  },
   "HEADER": {
     "TITLE": "CONFIGURATION",
     "SELECT": "Change language",

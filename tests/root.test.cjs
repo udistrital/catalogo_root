@@ -19,13 +19,20 @@ test('local maps the public catalog to the separate Angular microfrontend', () =
   assert.deepEqual(fs.readdirSync(path.resolve(__dirname, '../src/environments')).filter((name) => name.endsWith('.json')), []);
 });
 
-test('test and production do not invent MF URLs, gateway URLs or OIDC registration', () => {
+test('test imports the deployed single-spa entrypoint, production remains unconfigured', () => {
   for (const target of ['test', 'prod']) {
     const config = webpack({ [target]: true }, { mode: 'production' });
     const env = webpack.readEnvironment(target);
-    assert.equal(env.parcels['@udistrital/catalogo-mf'], '');
-    assert.equal(env.CHAT_API_BASE_URL, '');
-    assert.equal(env.TOKEN.CLIENTE_ID, '');
+    if (target === 'test') {
+      assert.equal(env.parcels['@udistrital/catalogo-mf'],
+        'https://pruebascatalogochatbot.portaloas.udistrital.edu.co/main.js');
+      assert.ok(env.CHAT_API_BASE_URL);
+      assert.ok(env.TOKEN.CLIENTE_ID);
+    } else {
+      assert.equal(env.parcels['@udistrital/catalogo-mf'], '');
+      assert.equal(env.CHAT_API_BASE_URL, '');
+      assert.equal(env.TOKEN.CLIENTE_ID, '');
+    }
     assert.equal(env.TOKEN.RESPONSE_TYPE, 'id_token token');
     assert.equal(config.devServer.proxy, undefined);
     assert.equal(config.resolve.alias['@catalogo/environment'],

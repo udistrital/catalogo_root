@@ -14,13 +14,10 @@ if (!url) {
   }
   finishShell();
 } else {
-  // In local dev, send the chat through webpack's same-origin proxy. The
-  // backend remains at the configured URL; the browser never calls it directly.
   const clientEnvironment = {
-    ...environment,
-    ...(environment.entorno === 'local' && environment.CHAT_API_BASE_URL
-      ? { CHAT_API_BASE_URL: new URL(environment.TOKEN.REDIRECT_URL).origin }
-      : {}),
+    production: environment.production,
+    entorno: environment.entorno,
+    TOKEN: environment.TOKEN,
     assetBaseUrl: new URL('.', url).href,
   };
   const routes = constructRoutes(layout, { props: { environment: clientEnvironment }, loaders: {} });

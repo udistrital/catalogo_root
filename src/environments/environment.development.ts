@@ -20,7 +20,7 @@ export const environment: CatalogoEnvironment = {
   },
   parcels: {
     '@udistrital/catalogo-root-config': '/udistrital-catalogo-root-config.js',
-    '@udistrital/catalogo-mf': '',
+    '@udistrital/catalogo-mf': 'https://pruebascatalogochatbot.portaloas.udistrital.edu.co/main.js',
   },
-  CHAT_API_BASE_URL: '',
+  CHAT_API_BASE_URL: 'http://pruebasapi2.intranetoas.udistrital.edu.co/gestor_vectorial_conocimiento',
 };

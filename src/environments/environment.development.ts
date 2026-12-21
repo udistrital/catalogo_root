@@ -22,5 +22,6 @@ export const environment: CatalogoEnvironment = {
     '@udistrital/catalogo-root-config': '/udistrital-catalogo-root-config.js',
     '@udistrital/catalogo-mf': 'https://pruebascatalogochatbot.portaloas.udistrital.edu.co/main.js',
   },
-  CHAT_API_BASE_URL: 'http://pruebasapi2.intranetoas.udistrital.edu.co/gestor_vectorial_conocimiento',
+  // El MF configura la base WSO2; connect-src ya permite su origen por TOKEN.AUTORIZATION_URL.
+  CHAT_API_BASE_URL: '',
 };

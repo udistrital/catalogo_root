@@ -93,7 +93,15 @@ export function createCatalogoShell() {
     for (const groupName of groups) {
       const data = catalogs[locale][groupName];
       const section = element('section', 'catalogo-programas');
-      section.append(element('h2', '', data.titulo));
+      const heading = element('div', 'catalogo-group-heading');
+      const groupText = element('div', 'catalogo-group-text');
+      const [name, ...area] = data.titulo.split(' - ');
+      const groupTitle = element('h2', '', name);
+      groupTitle.id = `catalogo-group-${groupName.toLowerCase()}`;
+      groupText.append(groupTitle, element('p', 'catalogo-group-area', area.join(' - ')));
+      heading.append(groupText);
+      section.setAttribute('aria-labelledby', groupTitle.id);
+      section.append(heading);
       const grid = element('div', 'app-grid');
       for (const [key, item] of Object.entries(data)) {
         if (key === 'titulo' || key === 'Apea' || typeof item === 'string') continue;
@@ -105,15 +113,24 @@ export function createCatalogoShell() {
           link.rel = 'noopener noreferrer';
         } else {
           link.removeAttribute('href');
+          link.setAttribute('aria-disabled', 'true');
         }
         const front = element('span', 'card-front');
         const image = element('img', 'app-image');
         image.src = `/${card.imagen.replace(/^\/+/, '')}`;
-        image.alt = card.nombre;
-        front.append(image);
-        const back = element('span', 'card-back');
-        back.append(element('strong', '', card.nombre), element('span', '', card.descripcion));
-        link.append(front, back);
+        image.alt = '';
+        image.loading = 'lazy';
+        const imageFrame = element('span', 'card-image');
+        imageFrame.append(image);
+        const copy = element('span', 'card-copy');
+        copy.append(element('strong', '', card.nombre), element('span', 'card-description', card.descripcion));
+        front.append(imageFrame, copy);
+        if (link.hasAttribute('href')) {
+          const arrow = element('span', 'card-arrow', '↗');
+          arrow.setAttribute('aria-hidden', 'true');
+          front.append(arrow);
+        }
+        link.append(front);
         grid.append(link);
       }
       section.append(grid);

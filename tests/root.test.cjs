@@ -26,7 +26,10 @@ test('test imports the deployed single-spa entrypoint, production remains unconf
     if (target === 'test') {
       assert.equal(env.parcels['@udistrital/catalogo-mf'],
         'https://pruebascatalogochatbot.portaloas.udistrital.edu.co/main.js');
-      assert.ok(env.CHAT_API_BASE_URL);
+      assert.equal(env.CHAT_API_BASE_URL, '');
+      assert.ok(config.plugins[0].userOptions.templateParameters.csp.includes(
+        'connect-src \'self\' https://pruebascatalogochatbot.portaloas.udistrital.edu.co https://autenticacion.portaloas.udistrital.edu.co',
+      ));
       assert.ok(env.TOKEN.CLIENTE_ID);
     } else {
       assert.equal(env.parcels['@udistrital/catalogo-mf'], '');
